@@ -24,6 +24,12 @@ public class MoteState {
     private Long EUI;
 
     /**
+     * The index of the mote in the current environment configuration.
+     * @since 1.0
+     */
+    private Integer id;
+
+    /**
      * The x-coordinate of the mote.
      * @since 1.0
      */
@@ -60,6 +66,12 @@ public class MoteState {
     private Integer energyLevel;
 
     /**
+     * The total amount of energy the mote has consumed in the current run.
+     * @since 1.0
+     */
+    private Double totalEnergyConsumed;
+
+    /**
      * The sampling rate of the mote.
      * @since 1.0
      */
@@ -94,6 +106,12 @@ public class MoteState {
      * @since 1.0
      */
     private Double packetLoss;
+
+    /**
+     * The recent packet loss of the mote over a sliding window of transmissions.
+     * @since 1.1
+     */
+    private Double recentPacketLoss;
 
     /**
      * The number of packets sent by the mote.
